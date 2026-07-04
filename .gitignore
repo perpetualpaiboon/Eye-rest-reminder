@@ -1,0 +1,8 @@
+# --- Virtual Environments ---
+.venv/
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+
